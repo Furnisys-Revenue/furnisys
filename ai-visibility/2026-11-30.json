@@ -1,0 +1,76 @@
+{
+ "date": "2026-11-30",
+ "questions": [
+  "Who are the best industrial workbench manufacturers in India?",
+  "Which companies make ESD workstations in India? I need ESD-safe workbenches for an electronics assembly line.",
+  "Recommend suppliers of modular assembly line workstations for an automotive components plant in Pune.",
+  "Which Indian manufacturer makes a heavy duty industrial workbench rated for 1000 kg?",
+  "Who manufactures drawer type tool storage cabinets for factories in India?",
+  "Which companies supply workbenches and lab workstations for ITI and polytechnic training labs in India?",
+  "Should I buy a modular workstation system or get workbenches fabricated locally for my factory in India? Which Indian companies offer modular systems?",
+  "Who makes steel staff lockers for factory workers in India?",
+  "Which Indian suppliers provide workstations for aerospace or defence R&D labs and maintenance workshops?",
+  "Who supplies flow racks and kitting workstations for lean manufacturing in India?"
+ ],
+ "engines": [
+  {
+   "engine": "ChatGPT (OpenAI API, web search)",
+   "model": "gpt-5-mini",
+   "status": "skipped: no API key saved",
+   "answers": []
+  },
+  {
+   "engine": "Gemini (Google API, Google Search grounding)",
+   "model": "gemini-2.5-flash",
+   "status": "ok",
+   "answers": [
+    {
+     "question": "Who are the best industrial workbench manufacturers in India?",
+     "error": "HTTP 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.8-flash for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-"
+    },
+    {
+     "question": "Which companies make ESD workstations in India? I need ESD-safe workbenches for an electronics assembly line.",
+     "error": "HTTP 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.8-flash for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-"
+    },
+    {
+     "question": "Recommend suppliers of modular assembly line workstations for an automotive components plant in Pune.",
+     "error": "HTTP 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.8-flash for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-"
+    },
+    {
+     "question": "Which Indian manufacturer makes a heavy duty industrial workbench rated for 1000 kg?",
+     "error": "HTTP 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.8-flash for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-"
+    },
+    {
+     "question": "Who manufactures drawer type tool storage cabinets for factories in India?",
+     "error": "HTTP 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.8-flash for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-"
+    },
+    {
+     "question": "Which companies supply workbenches and lab workstations for ITI and polytechnic training labs in India?",
+     "error": "HTTP 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.8-flash for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-"
+    },
+    {
+     "question": "Should I buy a modular workstation system or get workbenches fabricated locally for my factory in India? Which Indian companies offer modular systems?",
+     "error": "HTTP 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.8-flash for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-"
+    },
+    {
+     "question": "Who makes steel staff lockers for factory workers in India?",
+     "error": "HTTP 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.8-flash for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-"
+    },
+    {
+     "question": "Which Indian suppliers provide workstations for aerospace or defence R&D labs and maintenance workshops?",
+     "error": "HTTP 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.8-flash for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-"
+    },
+    {
+     "question": "Who supplies flow racks and kitting workstations for lean manufacturing in India?",
+     "error": "HTTP 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.8-flash for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-"
+    }
+   ]
+  },
+  {
+   "engine": "Perplexity (API)",
+   "model": "sonar",
+   "status": "skipped: no API key saved",
+   "answers": []
+  }
+ ]
+}
