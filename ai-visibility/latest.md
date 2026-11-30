@@ -20,7 +20,7 @@ Same 10 buyer questions every week, asked through each engine's API with web sea
 
 ## What each engine said about Furnisys
 
-### Gemini (Google API, Google Search grounding) — model gemini-3.8-flash
+### Gemini (Google API, Google Search grounding) — model gemini-2.5-flash-lite
 - Q1: error — HTTP 429: {
   "error": {
     "code": 429,
