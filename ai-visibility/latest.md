@@ -20,46 +20,46 @@ Same 10 buyer questions every week, asked through each engine's API with web sea
 
 ## What each engine said about Furnisys
 
-### Gemini (Google API, Google Search grounding) — model gemini-2.5-flash
-- Q1: error — HTTP 404: {
+### Gemini (Google API, Google Search grounding) — model gemini-3.8-flash
+- Q1: error — HTTP 429: {
   "error": {
-    "code": 404,
-    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use
-- Q2: error — HTTP 404: {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on t
+- Q2: error — HTTP 429: {
   "error": {
-    "code": 404,
-    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use
-- Q3: error — HTTP 404: {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on t
+- Q3: error — HTTP 429: {
   "error": {
-    "code": 404,
-    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use
-- Q4: error — HTTP 404: {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on t
+- Q4: error — HTTP 429: {
   "error": {
-    "code": 404,
-    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use
-- Q5: error — HTTP 404: {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on t
+- Q5: error — HTTP 429: {
   "error": {
-    "code": 404,
-    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use
-- Q6: error — HTTP 404: {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on t
+- Q6: error — HTTP 429: {
   "error": {
-    "code": 404,
-    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use
-- Q7: error — HTTP 404: {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on t
+- Q7: error — HTTP 429: {
   "error": {
-    "code": 404,
-    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use
-- Q8: error — HTTP 404: {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on t
+- Q8: error — HTTP 429: {
   "error": {
-    "code": 404,
-    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use
-- Q9: error — HTTP 404: {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on t
+- Q9: error — HTTP 429: {
   "error": {
-    "code": 404,
-    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use
-- Q10: error — HTTP 404: {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on t
+- Q10: error — HTTP 429: {
   "error": {
-    "code": 404,
-    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on t
 
 Full answers and sources: ai-visibility/2026-11-30.json
