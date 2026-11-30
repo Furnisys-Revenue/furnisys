@@ -34,8 +34,24 @@ const ENGINES = [
     },
   },
   {
-    name: 'Gemini (Google API, Google Search grounding)', key: env.GEMINI_API_KEY, model: env.GEMINI_MODEL || 'gemini-2.5-flash',
+    name: 'Gemini (Google API, Google Search grounding)', key: env.GEMINI_API_KEY, model: env.GEMINI_MODEL || 'gemini-3.8-flash',
     async ask(q) {
+      try { return await this.call(q); }
+      catch (err) {
+        if (!/HTTP 404/.test(err.message) || this.fellBack) throw err;
+        // Model retired: pick the newest available "flash" model that supports generateContent.
+        this.fellBack = true;
+        const res = await fetch('https://generativelanguage.googleapis.com/v1beta/models?pageSize=200', { headers: { 'x-goog-api-key': this.key } });
+        const list = ((await res.json()).models || [])
+          .filter(m => (m.supportedGenerationMethods || []).includes('generateContent') && /^models\/gemini-[\d.]+-flash$/.test(m.name))
+          .map(m => m.name.replace('models/', ''))
+          .sort((a, b) => parseFloat(b.split('-')[1]) - parseFloat(a.split('-')[1]));
+        if (!list.length) throw err;
+        this.model = list[0];
+        return await this.call(q);
+      }
+    },
+    async call(q) {
       const r = await post(`https://generativelanguage.googleapis.com/v1beta/models/${this.model}:generateContent`,
         { 'x-goog-api-key': this.key },
         { contents: [{ parts: [{ text: q }] }], tools: [{ google_search: {} }] });
