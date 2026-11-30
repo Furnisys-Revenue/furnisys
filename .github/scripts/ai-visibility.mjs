@@ -34,7 +34,7 @@ const ENGINES = [
     },
   },
   {
-    name: 'Gemini (Google API, Google Search grounding)', key: env.GEMINI_API_KEY, model: env.GEMINI_MODEL || 'gemini-3.8-flash',
+    name: 'Gemini (Google API, Google Search grounding)', key: env.GEMINI_API_KEY, model: env.GEMINI_MODEL || 'gemini-2.5-flash-lite', // free tier includes Google Search grounding only for Gemini 2.5 models
     async ask(q) {
       try { return await this.call(q); }
       catch (err) {
@@ -79,7 +79,7 @@ async function post(url, headers, body) {
     const res = await fetch(url, { method: 'POST', headers: { 'Content-Type': 'application/json', ...headers }, body: JSON.stringify(body) });
     const txt = await res.text();
     if (res.ok) return JSON.parse(txt);
-    if (attempt === 3 || (res.status < 500 && res.status !== 429)) throw new Error(`HTTP ${res.status}: ${txt.slice(0, 300)}`);
+    if (attempt === 3 || (res.status < 500 && res.status !== 429)) throw new Error(`HTTP ${res.status}: ${txt.slice(0, 600)}`);
     await new Promise(r => setTimeout(r, 5000 * attempt));
   }
 }
@@ -107,6 +107,7 @@ for (const e of ENGINES) {
     try {
       const { text, urls } = await e.ask(q);
       out.answers.push({ question: q, ...analyse(text, urls), urls: (urls || []).slice(0, 15), answer: text });
+      await new Promise(r => setTimeout(r, 7000));
     } catch (err) {
       out.answers.push({ question: q, error: String(err.message || err) });
     }
