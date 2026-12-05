@@ -179,3 +179,39 @@
     '<a href="' + quote + '" class="qc-bar-quote"><span>Get a quote</span></a>';
   document.body.appendChild(bar); document.body.classList.add('has-qc');
 })();
+
+// Product hero slideshow: the hero photo, then every photo of this product (data-slides), cross-fading.
+(function () {
+  var box = document.querySelector('.hero-img[data-slides]');
+  if (!box) return;
+  var first = box.querySelector('img'), list = box.getAttribute('data-slides').split(',').filter(Boolean);
+  if (!first || !list.length) return;
+  var alt = first.getAttribute('alt') || '';
+  box.classList.add('hs');
+  var slides = [first], i, cur = 0, timer = null, still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  first.classList.add('hs-slide', 'on');
+  list.forEach(function (src, n) {
+    var d = document.createElement('div');
+    d.className = 'hs-slide hs-fit'; d.style.setProperty('--bg', 'url("' + src + '")');
+    var im = new Image(); im.alt = alt + ' (photo ' + (n + 2) + ')'; im.decoding = 'async'; im.loading = 'lazy';
+    im.setAttribute('data-src', src); d.appendChild(im); box.appendChild(d); slides.push(d);
+  });
+  var dots = document.createElement('div'); dots.className = 'hs-dots';
+  slides.forEach(function (_, n) {
+    var b = document.createElement('button'); b.type = 'button'; b.setAttribute('aria-label', 'Show photo ' + (n + 1) + ' of ' + slides.length);
+    b.addEventListener('click', function () { go(n); restart(); }); dots.appendChild(b);
+  });
+  box.appendChild(dots);
+  function load(n) { var s = slides[n], im = s.tagName === 'IMG' ? null : s.querySelector('img'); if (im && !im.src) { im.loading = 'eager'; im.src = im.getAttribute('data-src'); } }
+  function go(n) {
+    load(n); load((n + 1) % slides.length);
+    slides[cur].classList.remove('on'); cur = n; slides[cur].classList.add('on');
+    [].forEach.call(dots.children, function (b, k) { b.classList.toggle('on', k === cur); b.setAttribute('aria-current', k === cur ? 'true' : 'false'); });
+  }
+  function next() { go((cur + 1) % slides.length); }
+  function restart() { clearInterval(timer); if (!still) timer = setInterval(next, 4000); }
+  box.addEventListener('mouseenter', function () { clearInterval(timer); });
+  box.addEventListener('mouseleave', restart);
+  document.addEventListener('visibilitychange', function () { if (document.hidden) clearInterval(timer); else restart(); });
+  go(0); restart();
+})();
