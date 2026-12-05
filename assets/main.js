@@ -194,7 +194,9 @@
     var d = document.createElement('div');
     d.className = 'hs-slide hs-fit'; d.style.setProperty('--bg', 'url("' + src + '")');
     var im = new Image(); im.alt = alt + ' (photo ' + (n + 2) + ')'; im.decoding = 'async'; im.loading = 'lazy';
-    im.setAttribute('data-src', src); d.appendChild(im); box.appendChild(d); slides.push(d);
+    im.setAttribute('data-src', src);
+    im.addEventListener('load', function () { var r = im.naturalWidth / im.naturalHeight, f = box.clientWidth / box.clientHeight; if (r > f * 0.78 && r < f * 1.4) d.classList.add('hs-cover'); });
+    d.appendChild(im); box.appendChild(d); slides.push(d);
   });
   var dots = document.createElement('div'); dots.className = 'hs-dots';
   slides.forEach(function (_, n) {
