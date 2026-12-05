@@ -1697,3 +1697,7 @@ img{height:auto}
 .post .photo.fitbg::before,.sol-card .photo.fitbg::before{display:none}
 .post .photo,.sol-card .photo{background:var(--tint)}
 /* /v79 */
+
+/* All-products cards: whole photo, card filled by a blurred copy (no crop, no white gaps) */
+.product .photo.fitbg{background:var(--tint)}
+.product .photo.fitbg img{padding:0}
