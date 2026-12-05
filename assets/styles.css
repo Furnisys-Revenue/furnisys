@@ -1703,7 +1703,7 @@ img{height:auto}
 .product .photo.fitbg img{padding:0}
 /* Product hero slideshow */
 .hero-img.hs{position:relative;isolation:isolate}
-.hero-img.hs .hs-slide{position:absolute;inset:0;width:100%;height:100%;opacity:0;transition:opacity .9s ease}
+.hero-img.hs .hs-slide{position:absolute;inset:0;width:100%;height:100%;opacity:0;transition:opacity .6s ease}
 .hero-img.hs .hs-slide.on{opacity:1}
 .hero-img.hs img.hs-slide{object-fit:cover}
 .hs-fit{overflow:hidden;background:var(--grey4)}
