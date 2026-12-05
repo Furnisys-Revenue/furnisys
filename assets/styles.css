@@ -1715,3 +1715,6 @@ img{height:auto}
 .hs-dots button{pointer-events:auto;width:8px;height:8px;padding:0;border:0;border-radius:50%;background:rgba(255,255,255,.6);box-shadow:0 0 0 1px rgba(0,35,80,.25);cursor:pointer;transition:width .3s,background .3s}
 .hs-dots button.on{width:22px;border-radius:4px;background:#fff}
 @media (prefers-reduced-motion:reduce){.hero-img.hs .hs-slide{transition:none}}
+
+/* Photos carry the light watermark themselves; the old dense overlays are switched off */
+.wm,.lb-wm{display:none!important}
