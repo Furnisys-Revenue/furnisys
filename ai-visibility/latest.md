@@ -1,4 +1,4 @@
-# AI answer visibility — 2026-11-30
+# AI answer visibility — 2026-12-07
 
 Same 10 buyer questions every week, asked through each engine's API with web search on (no login, no chat history).
 "Position" counts list items/bold names before Furnisys first appears (1 = first). "Cited" = furnisys.co.in among the sources.
@@ -62,4 +62,4 @@ Same 10 buyer questions every week, asked through each engine's API with web sea
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on t
 
-Full answers and sources: ai-visibility/2026-11-30.json
+Full answers and sources: ai-visibility/2026-12-07.json
