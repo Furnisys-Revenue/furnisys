@@ -107,6 +107,18 @@ module.exports = async (req, res) => {
       if (!val) continue;
       for (const l of labels) { const f = byLabel(l); if (f && rec[f.api_name] === undefined) { if (f.data_type === 'picklist' || f.data_type === 'multiselectpicklist') setPick(f.api_name, val); else set(f.api_name, String(val).slice(0, f.length || 255)); break; } }
     }
+    // Application / operation and Main problem to solve (enquiry form), written once these fields exist in Leads (matched by label)
+    const appVal = a.application === 'Other' && a.application_other ? `Other: ${a.application_other}` : a.application;
+    const probs = (a.problems || '').split(';').map(s => s.trim()).filter(Boolean);
+    for (const [labels, val, list] of [[['Application/Operation', 'Application / Operation', 'Application', 'Operation', 'Application Operation'], appVal, a.application ? [a.application] : []],
+                                       [['Main problem to solve', 'Main Problem', 'Problem to solve', 'Main Problems'], probs.map(p => p === 'Other' && a.problems_other ? `Other: ${a.problems_other}` : p).join('; '), probs]]) {
+      if (!val) continue;
+      const f = labels.map(byLabel).find(Boolean);
+      if (!f || rec[f.api_name] !== undefined || f.read_only || f.field_read_only) continue;
+      if (f.data_type === 'multiselectpicklist') rec[f.api_name] = [...new Set(list.map(v => pick(f, v)))];
+      else if (f.data_type === 'picklist') setPick(f.api_name, list[0] || val);
+      else set(f.api_name, String(val).slice(0, f.length || 255));
+    }
     // attribution captured on arrival (first touch / last touch), FUR-011
     const at = (b.attr && typeof b.attr === 'object') ? b.attr : {};
     const tq = t => t ? Object.entries(t).map(([k, v]) => `${k}=${v}`).join('&') : '';

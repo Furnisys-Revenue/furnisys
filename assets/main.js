@@ -221,3 +221,20 @@
   if (firstIm.complete && firstIm.naturalWidth) start(); else { firstIm.addEventListener('load', start, { once: true }); firstIm.addEventListener('error', function () { go(slides.length - 1); restart(); }, { once: true }); }
   [].forEach.call(dots.children, function (b, k) { b.classList.toggle('on', k === slides.length - 1); });
 })();
+
+// enquiry form: "Main problem to solve" checkboxes -> one value; show "please specify" boxes for Other
+(function () {
+  document.querySelectorAll('.nf-form').forEach(function (F) {
+    var app = F.querySelector('[data-k=application]'), appO = F.querySelector('.nf-app-other');
+    var fs = F.querySelector('.nf-probs'); if (!app && !fs) return;
+    function sync() {
+      if (app && appO) { appO.hidden = app.value !== 'Other'; if (appO.hidden) appO.querySelector('input').value = ''; }
+      if (fs) {
+        var vals = [].map.call(fs.querySelectorAll('input[type=checkbox]:checked'), function (c) { return c.value; });
+        fs.querySelector('[data-k=problems]').value = vals.join('; ');
+        var po = fs.querySelector('.nf-prob-other'); po.hidden = vals.indexOf('Other') < 0; if (po.hidden) po.querySelector('input').value = '';
+      }
+    }
+    F.addEventListener('change', sync); F.addEventListener('reset', function () { setTimeout(sync, 0); }); sync();
+  });
+})();

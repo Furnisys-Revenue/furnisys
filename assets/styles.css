@@ -1718,3 +1718,12 @@ img{height:auto}
 
 /* Photos carry the light watermark themselves; the old dense overlays are switched off */
 .wm,.lb-wm{display:none!important}
+.nf-probs{border:0;margin:0;padding:0;display:grid;gap:.5rem;min-width:0}
+.nf-probs legend{font:600 .85rem var(--f-sub);color:var(--blue);padding:0;margin-bottom:.45rem}
+.nf-probs legend small{font-weight:400;color:var(--grey5,#666)}
+.nf-chk{display:flex;flex-wrap:wrap;gap:.45rem}
+.nf-form .nf-chk label{display:inline-flex;align-items:center;gap:.4rem;font:500 .85rem var(--f-body,inherit);color:var(--ink,#222);border:1px solid var(--grey3);border-radius:999px;padding:.4rem .8rem;background:#fff;cursor:pointer}
+.nf-form .nf-chk input[type=checkbox]{width:1rem;height:1rem;padding:0;margin:0;accent-color:var(--blue)}
+.nf-form .nf-chk label:has(input:checked){border-color:var(--blue);background:color-mix(in srgb,var(--blue) 8%,#fff)}
+.nf-form .nf-chk label:focus-within{outline:2px solid var(--blue);outline-offset:1px}
+.nf-form [hidden]{display:none!important}
