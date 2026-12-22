@@ -4,7 +4,7 @@ name: Notify search engines (IndexNow)
 on:
   push:
     branches: [main]
-    paths-ignore: ['ai-visibility/**', '.github/**', '**.md']
+    paths-ignore: ['ai-visibility/**', 'search-console/**', '.github/**', '**.md']
   workflow_dispatch:
 jobs:
   indexnow:

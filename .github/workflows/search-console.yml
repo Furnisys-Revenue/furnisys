@@ -1,0 +1,43 @@
+# Weekly Google Search Console report: clicks, impressions, top queries and pages, queries close to
+# page 1, URL Inspection (is each guide indexed?) and sitemap status.
+# Results are committed to search-console/ (not published on the website) and read by the weekly SEO run.
+#
+# One-time setup (about 10 minutes, needs the Google account that owns the Search Console property):
+# 1. console.cloud.google.com > create or pick a project > APIs & Services > Library >
+#    enable "Google Search Console API".
+# 2. IAM & Admin > Service accounts > Create service account (any name, no roles needed) >
+#    Keys > Add key > JSON. A .json file downloads.
+# 3. search.google.com/search-console > the furnisys.co.in property > Settings > Users and permissions >
+#    Add user > paste the service account's email (…@….iam.gserviceaccount.com) > permission "Restricted".
+# 4. GitHub repo > Settings > Secrets and variables > Actions > New repository secret
+#    named GSC_SERVICE_ACCOUNT_JSON, value = the whole contents of the .json file.
+# 5. Actions tab > "Search Console report" > Run workflow, to test.
+# Optional repository variables: GSC_SITE_URL (e.g. sc-domain:furnisys.co.in or https://www.furnisys.co.in/),
+# GSC_INSPECT_URLS (comma-separated paths to check for indexing).
+name: Search Console report
+on:
+  schedule:
+    - cron: '47 1 * * 1'   # Mondays 07:17 IST, ready before the Tuesday SEO run
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  report:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - name: Pull Search Console data
+        env:
+          GSC_SERVICE_ACCOUNT_JSON: ${{ secrets.GSC_SERVICE_ACCOUNT_JSON }}
+          GSC_SITE_URL: ${{ vars.GSC_SITE_URL }}
+          GSC_INSPECT_URLS: ${{ vars.GSC_INSPECT_URLS }}
+        run: node .github/scripts/search-console.mjs
+      - name: Save results
+        run: |
+          git config user.name "furnisys-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add search-console
+          git diff --cached --quiet || (git commit -m "Search Console report $(date -u +%F)" && git pull --rebase && git push)
