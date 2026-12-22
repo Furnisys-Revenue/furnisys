@@ -610,6 +610,16 @@
       "source": "/partner-parivartan4excellence",
       "destination": "/find-a-partner",
       "permanent": true
+    },
+    {
+      "source": "/elementskit-content/:path*",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/elementor-:id",
+      "destination": "/",
+      "permanent": true
     }
   ],
   "headers": [
