@@ -673,6 +673,10 @@
   ],
   "rewrites": [
     {
+      "source": "/assets/applications/:name",
+      "destination": "/api/app-image?n=:name"
+    },
+    {
       "source": "/faqs",
       "destination": "/furnisys-faq"
     },
