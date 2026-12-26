@@ -1870,3 +1870,11 @@ img[src*="/assets/applications/"]{object-fit:contain!important;object-position:c
 .sl-list li{line-height:1.6}
 .sl-list b{display:block;color:var(--ink)}
 .sl-src{color:var(--grey1);margin-top:.5rem}
+.sl-app .sl-img{aspect-ratio:1/1;background:#fff}
+.sl-app .sl-img img{object-fit:contain}
+.sl-app .sl-body p{font-size:.85rem;color:var(--grey1);margin:.25rem 0 .5rem}
+.sl-sel{display:grid;gap:.35rem;margin:0 0 1rem}
+.sl-sel span{font:600 .85rem/1.2 var(--f-sub);color:var(--ink)}
+.sl-sel select{width:100%;padding:.6rem .7rem;border:1px solid var(--grey3);border-radius:10px;background:var(--white);font:inherit;color:var(--ink)}
+.sl-apps .sl-search{display:block;margin-bottom:1rem}
+.sl-none{margin-top:1rem;color:var(--grey1)}
