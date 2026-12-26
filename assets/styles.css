@@ -1839,3 +1839,12 @@ img{height:auto}
 .wt-more{display:flex;justify-content:center;margin-top:2rem}
 .wt-more .btn[hidden]{display:none}
 [data-wtapps] .al-chips{margin-bottom:1.5rem}
+/* application page hero + setup spacing */
+.sl-dhead .sl-space{margin-bottom:.35rem}
+.ap-appname{margin:.5rem 0 .5rem;line-height:1.5}
+.sl-dhead .sl-h1{margin:.5rem 0 .9rem}
+.sl-dhead .sl-meta{margin-top:.9rem}
+.sl-dhead .hero-ctas{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.5rem!important}
+.ap-extra{margin-top:1.4rem;padding-top:1.2rem;border-top:1px solid var(--grey3);gap:1rem}
+.ap-extra p{line-height:1.6}
+.ap-extra span{margin-bottom:.25rem}
