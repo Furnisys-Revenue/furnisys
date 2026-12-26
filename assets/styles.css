@@ -1866,3 +1866,7 @@ img[src*="/assets/applications/"]{object-fit:contain!important;object-position:c
 .dd-link{text-decoration:none}
 .dd-link::after{display:none}
 .dd-plain:hover .dd-link{color:var(--blue)}
+.sl-list{margin:0;padding-left:1.1rem;display:grid;gap:.6rem}
+.sl-list li{line-height:1.6}
+.sl-list b{display:block;color:var(--ink)}
+.sl-src{color:var(--grey1);margin-top:.5rem}
