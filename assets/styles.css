@@ -1835,3 +1835,4 @@ img{height:auto}
 .vt-out li a{display:flex;align-items:flex-start;gap:inherit;color:inherit;text-decoration:none}
 .vt-out li a:hover{color:var(--red)}
 .vt-out .btn{margin-top:1rem}
+.vt-out .btn{justify-self:start;margin-top:.3rem}
