@@ -69,6 +69,23 @@
       if (!open) { var sel = list.querySelector('[aria-selected="true"]'); if (sel && sel.classList.contains('vt-more')) tabs[0].click(); }
     });
   });
+  document.querySelectorAll('[data-wtapps]').forEach(function (sec) {
+    var cards = Array.prototype.slice.call(sec.querySelectorAll('.al-cfg')), more = sec.querySelector('.wt-more .btn'), f = 'all', all = false, LIM = 9;
+    function draw() {
+      var m = cards.filter(function (c) { return f === 'all' || c.getAttribute('data-ind') === f; });
+      cards.forEach(function (c) { c.hidden = true; });
+      m.forEach(function (c, i) { c.hidden = !all && i >= LIM; });
+      more.hidden = m.length <= LIM; more.textContent = all ? 'Show fewer' : 'Show all ' + m.length + ' applications';
+    }
+    sec.querySelectorAll('.al-chip').forEach(function (b) {
+      b.addEventListener('click', function () {
+        sec.querySelectorAll('.al-chip').forEach(function (x) { x.setAttribute('aria-pressed', x === b ? 'true' : 'false'); });
+        f = b.getAttribute('data-ind'); all = false; draw();
+      });
+    });
+    more.addEventListener('click', function () { all = !all; draw(); if (!all) sec.scrollIntoView({ block: 'start' }); });
+    draw();
+  });
   document.querySelectorAll('.fchips').forEach(function (g) {
     var grid = g.nextElementSibling;
     if (!grid || !grid.classList.contains('filterable')) return;

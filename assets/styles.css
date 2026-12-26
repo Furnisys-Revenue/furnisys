@@ -1836,3 +1836,6 @@ img{height:auto}
 .vt-out li a:hover{color:var(--red)}
 .vt-out .btn{margin-top:1rem}
 .vt-out .btn{justify-self:start;margin-top:.3rem}
+.wt-more{display:flex;justify-content:center;margin-top:2rem}
+.wt-more .btn[hidden]{display:none}
+[data-wtapps] .al-chips{margin-bottom:1.5rem}
