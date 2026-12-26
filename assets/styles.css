@@ -1876,3 +1876,5 @@ img[src*="/assets/applications/"]{object-fit:contain!important;object-position:c
 .sl-fs-space{max-height:22rem;overflow:auto}
 .sl-more{display:flex;justify-content:center;margin-top:2rem}
 .sl-app .sl-meta{margin:.1rem 0 .6rem}
+.sl-opt.sl-gen span{font-weight:600;color:var(--ink)}
+.sl-divider{display:block;margin:.75rem 0 .4rem;padding-top:.6rem;border-top:1px solid var(--grey3);font:600 .78rem/1.2 var(--f-sub);color:var(--grey1)}
