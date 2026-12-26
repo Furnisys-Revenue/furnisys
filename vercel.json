@@ -620,6 +620,11 @@
       "source": "/elementor-:id",
       "destination": "/",
       "permanent": true
+    },
+    {
+      "source": "/panel-and-part-removal-tagging-and-storage-during-checks-aerospace",
+      "destination": "/link-trolley-for-panel-and-part-removal-tagging-and-storage-during-checks",
+      "permanent": true
     }
   ],
   "headers": [
