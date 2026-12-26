@@ -1911,3 +1911,7 @@ img[src*="/assets/applications/"]{object-fit:contain!important;object-position:c
 .ap-setup2 .ap-tier{display:block;margin:0 0 1.25rem;padding:0;border:0;background:none}
 .ap-setup2 .ap-tier h3{display:block;margin:0 0 .6rem}
 .ap-setup2 .ap-bo{background:none;padding:0}
+.ap-setup2{margin-top:0;align-items:stretch}
+.ap-setup2 .ap-tiers .ap-h2{margin:.35rem 0 .75rem}
+.ap-setup2 .ap-why{margin:0 0 1.5rem;max-width:none}
+.ap-setup2 .ap-spec{align-self:start}
