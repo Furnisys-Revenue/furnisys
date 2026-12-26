@@ -1863,3 +1863,6 @@ img[src*="/assets/applications/"]{object-fit:contain!important;object-position:c
 .brp-out li a{display:flex;gap:.5rem;align-items:flex-start;color:inherit;text-decoration:none}
 .brp-out.vt-add{margin-top:1.75rem;padding-top:1.5rem;border-top:1px solid var(--grey3)}
 .brp-out .btn{justify-self:start}
+.dd-link{text-decoration:none}
+.dd-link::after{display:none}
+.dd-plain:hover .dd-link{color:var(--blue)}
