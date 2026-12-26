@@ -1825,3 +1825,10 @@ img{height:auto}
 .ap-extra p{margin:0;font-size:.88rem;line-height:1.55;color:var(--grey1)}
 .ap-extra span{display:block;font-weight:600;color:var(--ink);font-size:.85rem}
 @media (max-width:860px){.ap-setup{grid-template-columns:1fr;gap:1.5rem}}
+.vtabs .vt-more{display:none}
+.vtabs.vt-open .vt-more{display:flex}
+.vtabs.vt-open{position:static}
+.vt-all{margin-top:.2rem;padding:.7rem 1rem;border:1px dashed var(--blue);border-radius:10px;background:#fff;color:var(--blue);font:inherit;font-weight:600;font-size:.92rem;cursor:pointer;text-align:center;letter-spacing:normal}
+.vt-all:hover{background:var(--grey4)}
+.vt-all:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
+@media (max-width:960px){.vt-all{white-space:nowrap;flex:0 0 auto}}

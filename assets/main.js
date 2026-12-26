@@ -57,6 +57,18 @@
       });
     });
   });
+  document.querySelectorAll('.vtabs').forEach(function (list) {
+    var tabs = list.querySelectorAll('[role="tab"]'), LIM = 11;
+    if (tabs.length <= LIM) return;
+    for (var i = LIM; i < tabs.length; i++) tabs[i].classList.add('vt-more');
+    var b = document.createElement('button'); b.type = 'button'; b.className = 'vt-all'; b.setAttribute('aria-expanded', 'false');
+    var label = 'Show all ' + tabs.length + ' spaces'; b.textContent = label; list.appendChild(b);
+    b.addEventListener('click', function () {
+      var open = list.classList.toggle('vt-open'); b.setAttribute('aria-expanded', open ? 'true' : 'false');
+      b.textContent = open ? 'Show fewer spaces' : label;
+      if (!open) { var sel = list.querySelector('[aria-selected="true"]'); if (sel && sel.classList.contains('vt-more')) tabs[0].click(); }
+    });
+  });
   document.querySelectorAll('.fchips').forEach(function (g) {
     var grid = g.nextElementSibling;
     if (!grid || !grid.classList.contains('filterable')) return;
