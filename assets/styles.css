@@ -1849,3 +1849,10 @@ img{height:auto}
 .ap-extra p{line-height:1.6}
 .ap-extra span{margin-bottom:.25rem}
 .sl-dhead .sl-space{margin-bottom:.7rem}.ap-appname{margin:0 0 .6rem}
+/* application images: always show the whole picture, never crop */
+img[src*="/assets/applications/"]{object-fit:contain!important;object-position:center!important}
+.ap-dimg{aspect-ratio:auto!important;background:transparent}
+.ap-dimg img{height:auto!important;display:block}
+.ap-fig img{aspect-ratio:auto!important;height:auto!important}
+.cfg-photo:has(img[src*="/assets/applications/"]),.photo:has(img[src*="/assets/applications/"]),.brp-img:has(img[src*="/assets/applications/"]){background:#fff}
+.vt-app img{background:#fff}
