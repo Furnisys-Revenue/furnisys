@@ -22,6 +22,7 @@
   });
   document.querySelectorAll('.dd-btn').forEach(function (b) {
     b.addEventListener('click', function () {
+      if (b.dataset.href && window.matchMedia('(min-width: 961px)').matches) { location.href = b.dataset.href; return; }
       var dd = b.parentNode, open = !dd.classList.contains('open');
       document.querySelectorAll('.dd.open').forEach(function (o) { if (o !== dd) { o.classList.remove('open'); o.firstChild.setAttribute('aria-expanded', 'false'); } });
       dd.classList.toggle('open', open); b.setAttribute('aria-expanded', open ? 'true' : 'false');
