@@ -1856,3 +1856,4 @@ img[src*="/assets/applications/"]{object-fit:contain!important;object-position:c
 .ap-fig img{aspect-ratio:auto!important;height:auto!important}
 .cfg-photo:has(img[src*="/assets/applications/"]),.photo:has(img[src*="/assets/applications/"]),.brp-img:has(img[src*="/assets/applications/"]){background:#fff}
 .vt-app img{background:#fff}
+.sl-img:has(img[src*="/assets/applications/"]){background:#fff}
