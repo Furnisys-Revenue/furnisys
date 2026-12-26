@@ -1881,3 +1881,30 @@ img[src*="/assets/applications/"]{object-fit:contain!important;object-position:c
 .sl-ph span{font:500 .85rem var(--f-sub);color:var(--grey1)}
 .sl-soon{cursor:default}
 .sl-soon-tag{display:inline-block;margin-top:.2rem;font:600 .75rem var(--f-sub);color:var(--grey1)}
+.ap-ch2{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:1.5rem;margin-top:1.25rem}
+.ap-box{border-radius:16px;padding:1.5rem 1.6rem;background:var(--white);border:1px solid var(--grey3)}
+.ap-box-pain{border-top:3px solid var(--red)}
+.ap-box-help{border-top:3px solid var(--blue);background:var(--tint)}
+.ap-box .ap-k{display:block;margin-bottom:1rem}
+.ap-chl,.ap-hl{list-style:none;margin:0;padding:0;display:grid;gap:1rem}
+.ap-chl b{display:block;font:600 1rem/1.35 var(--f-sub);color:var(--ink);margin-bottom:.25rem}
+.ap-chl span,.ap-hl li{font-size:.95rem;line-height:1.6;color:var(--grey1)}
+.ap-hl li{padding-left:1.4rem;position:relative}
+.ap-hl li::before{content:"";position:absolute;left:0;top:.55rem;width:.55rem;height:.55rem;border-radius:50%;background:var(--blue)}
+.ap-strip{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1rem;margin-top:1.5rem}
+.ap-strip>div{background:var(--white);border:1px solid var(--grey3);border-radius:12px;padding:1rem 1.1rem}
+.ap-strip span{display:block;font:600 .75rem/1.2 var(--f-sub);color:var(--red);margin-bottom:.35rem}
+.ap-strip b{font:600 .95rem/1.4 var(--f-sub);color:var(--ink)}
+.ap-setup2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:2rem;margin-top:1.5rem;align-items:start}
+.ap-tier{margin-bottom:1.25rem}
+.ap-tier h3,.ap-spec h3{font:600 1rem/1.3 var(--f-sub);color:var(--ink);margin:0 0 .6rem}
+.ap-bo{font-size:.92rem;color:var(--grey1);margin:0 0 1.25rem}
+.ap-spec{background:var(--grey4);border-radius:16px;padding:1.5rem 1.6rem}
+.ap-spec dl{margin:0;display:grid;gap:0}
+.ap-spec dl>div{display:grid;grid-template-columns:7.5rem 1fr;gap:1rem;padding:.7rem 0;border-bottom:1px solid var(--grey3)}
+.ap-spec dl>div:last-child{border-bottom:0}
+.ap-spec dt{font:600 .85rem/1.4 var(--f-sub);color:var(--ink)}
+.ap-spec dd{margin:0;font-size:.92rem;line-height:1.5;color:var(--grey1)}
+.ap-spec .small{margin:.75rem 0 0;color:var(--grey1)}
+@media (max-width:960px){.ap-ch2,.ap-setup2{grid-template-columns:1fr}.ap-strip{grid-template-columns:1fr 1fr}}
+@media (max-width:560px){.ap-strip{grid-template-columns:1fr}}
