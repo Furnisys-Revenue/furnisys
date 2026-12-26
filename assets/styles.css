@@ -1832,3 +1832,6 @@ img{height:auto}
 .vt-all:hover{background:var(--grey4)}
 .vt-all:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
 @media (max-width:960px){.vt-all{white-space:nowrap;flex:0 0 auto}}
+.vt-out li a{display:flex;align-items:flex-start;gap:inherit;color:inherit;text-decoration:none}
+.vt-out li a:hover{color:var(--red)}
+.vt-out .btn{margin-top:1rem}
