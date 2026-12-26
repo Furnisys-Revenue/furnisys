@@ -18,12 +18,12 @@ module.exports = async (req, res) => {
       const sharp = require('sharp');
       const img = sharp(buf); const m = await img.metadata();
       buf = await img.extract({ left: 0, top: 0, width: m.width, height: Math.floor(m.height * CROP[key]) }).jpeg({ quality: 88 }).toBuffer();
-      res.setHeader('Content-Type', 'image/jpeg'); res.setHeader('Cache-Control', 'public, max-age=31536000, s-maxage=31536000, immutable'); res.setHeader('X-Robots-Tag', 'all');
+      res.setHeader('Content-Type', 'image/jpeg'); res.setHeader('Cache-Control', 'public, max-age=31536000, s-maxage=31536000, immutable'); res.setHeader('X-Robots-Tag', 'all'); res.setHeader('Access-Control-Allow-Origin', '*');
       res.status(200).send(buf); return;
     }
     res.setHeader('Content-Type', r.headers.get('content-type') || 'image/jpeg');
     res.setHeader('Cache-Control', 'public, max-age=31536000, s-maxage=31536000, immutable');
-    res.setHeader('X-Robots-Tag', 'all');
+    res.setHeader('X-Robots-Tag', 'all'); res.setHeader('Access-Control-Allow-Origin', '*');
     res.status(200).send(buf);
   } catch (e) {
     res.status(502).send('Fetch failed');
