@@ -2,8 +2,7 @@
 // Serves the two application images of each IndiaMART-published application under its SEO file name.
 // Only names listed in _app-images.json are served, so this is not an open proxy.
 const MAP = require('./_app-images.json');
-// IndiaMART images uploaded with the picture repeated below itself: keep only the top part (the full picture).
-const CROP = { 'task-card-and-records-point-at-the-bay-aerospace-1': 0.655, 'tool-and-kit-staging-at-the-aircraft-aerospace-1': 0.655, 'aog-part-receipt-and-quarantine-aerospace-2': 0.655 };
+const CROP = {}; // no cropping: images are always served exactly as uploaded on IndiaMART
 
 module.exports = async (req, res) => {
   const name = String((req.query && req.query.n) || '').replace(/[^a-z0-9.\-]/gi, '');
