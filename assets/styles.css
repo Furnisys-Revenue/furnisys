@@ -1875,3 +1875,4 @@ img[src*="/assets/applications/"]{object-fit:contain!important;object-position:c
 .sl-app .sl-body p{font-size:.85rem;color:var(--grey1);margin:.25rem 0 .5rem}
 .sl-fs-space{max-height:22rem;overflow:auto}
 .sl-more{display:flex;justify-content:center;margin-top:2rem}
+.sl-app .sl-meta{margin:.1rem 0 .6rem}
