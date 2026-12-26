@@ -1908,3 +1908,6 @@ img[src*="/assets/applications/"]{object-fit:contain!important;object-position:c
 .ap-spec .small{margin:.75rem 0 0;color:var(--grey1)}
 @media (max-width:960px){.ap-ch2,.ap-setup2{grid-template-columns:1fr}.ap-strip{grid-template-columns:1fr 1fr}}
 @media (max-width:560px){.ap-strip{grid-template-columns:1fr}}
+.ap-setup2 .ap-tier{display:block;margin:0 0 1.25rem;padding:0;border:0;background:none}
+.ap-setup2 .ap-tier h3{display:block;margin:0 0 .6rem}
+.ap-setup2 .ap-bo{background:none;padding:0}
