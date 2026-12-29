@@ -1917,3 +1917,5 @@ img[src*="/assets/applications/"]{object-fit:contain!important;object-position:c
 .ap-setup2 .ap-spec{align-self:start}
 .ap-feat{margin:.75rem 0 0;padding-left:1.1rem;display:grid;gap:.35rem;font-size:.92rem;color:var(--grey1)}
 .ap-ch2>:only-child{grid-column:1/-1}
+.sb-media:has(.sb-photo){aspect-ratio:auto;display:block}
+.sb-media .sb-photo{height:auto;display:block;background:none}
