@@ -1925,3 +1925,8 @@ img[src*="/assets/applications/"]{object-fit:contain!important;object-position:c
 /* Six-item menu (with Shop): keep the logo full size on small laptops */
 .site-header .brand{flex:none}
 @media (min-width:961px) and (max-width:1140px){.site-header .wrap{gap:.8rem}.site-header .nav{gap:.75rem}.site-header .nav a,.site-header .dd-btn{font-size:.86rem;gap:.3rem}.site-header .nav a.btn{padding:.55rem .75rem}.site-header .brand-logo{width:180px;height:auto}}
+.nav-shop{gap:.4rem}
+.nav-shop svg{width:19px;height:19px;flex:none}
+.nav .nav-shop{justify-content:flex-start}
+@media (min-width:1201px){.site-header .nav{gap:1.45rem}}
+@media (min-width:961px) and (max-width:1040px){.site-header .nav{gap:.55rem}.site-header .brand-logo{width:165px}}
