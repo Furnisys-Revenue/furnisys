@@ -1921,3 +1921,7 @@ img[src*="/assets/applications/"]{object-fit:contain!important;object-position:c
 .sb-media .sb-photo{height:auto;display:block;background:none}
 .sb-hero-img{background:#f6f8fc}
 .sb-hero-img img{display:block;width:100%;height:auto}
+
+/* Six-item menu (with Shop): keep the logo full size on small laptops */
+.site-header .brand{flex:none}
+@media (min-width:961px) and (max-width:1140px){.site-header .wrap{gap:.8rem}.site-header .nav{gap:.75rem}.site-header .nav a,.site-header .dd-btn{font-size:.86rem;gap:.3rem}.site-header .nav a.btn{padding:.55rem .75rem}.site-header .brand-logo{width:180px;height:auto}}
